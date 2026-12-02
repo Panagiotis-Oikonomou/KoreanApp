@@ -5,6 +5,7 @@ To sulk, get offended: 삐지다
 To expect, look forward to something: 기대하다
 To become nervous: 긴장하다
 To become angry: 화나다
+To cheer up, gather strength: 기운 내다
 [End]
 
 
@@ -197,6 +198,7 @@ To have an interview: 면접을 보다
 To take a test: 시험을 보다
 To land: 착륙하다
 To publish: 출판하다 , 발행하다
+To be promoted(at work): 승진하다
 [End]
 
 
@@ -223,7 +225,7 @@ To surround: 둘러싸다
 To measure: 재다
 To squeeze, set [plans]: 짜다
 To sew: 꿰매다
-To remove, get rid off: 없애다
+To remove, get rid of: 없애다
 To repair: 수리하다
 [End]
 

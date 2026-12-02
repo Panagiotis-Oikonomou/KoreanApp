@@ -45,6 +45,14 @@ fun WordsScreen(navController: NavController) {
         )
 
         Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("adjectives")}
+        ) { Text(text = "Adjectives 형용사", fontSize = 20.sp)}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("verbs")}
+        ) { Text(text = "Verbs 동사", fontSize = 20.sp)}
+
+        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Animals")}
         ) { Text(text = "Animals", fontSize = 20.sp)}
 
@@ -113,6 +121,10 @@ fun WordsScreen(navController: NavController) {
         ) { Text(text = "School", fontSize = 20.sp)}
 
         Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/School Objects")}
+        ) { Text(text = "School Objects", fontSize = 20.sp)}
+
+        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/School Subjects")}
         ) { Text(text = "School Subjects", fontSize = 20.sp)}
 
@@ -121,12 +133,12 @@ fun WordsScreen(navController: NavController) {
         ) { Text(text = "Directions", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("adjectives")}
-        ) { Text(text = "Adjectives 형용사", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Money Related")}
+        ) { Text(text = "Money Related", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("verbs")}
-        ) { Text(text = "Verbs 동사", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Time")}
+        ) { Text(text = "Time", fontSize = 20.sp)}
 
         Spacer(modifier = Modifier.height(16.dp))
     }

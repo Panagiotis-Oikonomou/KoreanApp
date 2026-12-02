@@ -30,6 +30,8 @@ Country: 나라
 Australia: 호주
 Germany: 독일
 Thailand: 태국
+International: 국제
+Country: 국가
 [End]
 
 
@@ -68,6 +70,7 @@ Knife: 칼
 Ladle: 국자
 Plate: 접시
 Trashcan: 쓰레기동
+Straw: 빨대
 [End]
 
 
@@ -80,6 +83,9 @@ Toothbrush: 칫솔
 Towel: 수건
 Charger: 충전기
 Parachute: 낙하산
+Leash: 목줄
+Rope, string: 줄
+Map: 지도
 [End]
 
 
@@ -128,6 +134,7 @@ Prosecutor: 검사
 Secretary: 비서
 Veterinarian: 수의사
 Waiter: 정업원
+Manager, section chief(in a company, organization): 과장님
 [End]
 
 
@@ -162,6 +169,9 @@ Island: 섬
 Lake: 호수
 Leaf: 잎
 Valley: 계곡
+World: 세계
+Stone: 돌
+Dust: 먼지
 [End]
 
 
@@ -212,6 +222,7 @@ Refrigerator: 냉장고
 Table: 탁자
 Toilet: 변기
 Washing machine: 세탁기
+Furniture: 가구
 [End]
 
 
@@ -232,18 +243,33 @@ Police station: 경찰서
 Pharmacy: 약국
 Temple: 절
 Department store: 백화점
+Entrance: 입구
+Hometown: 고향
+Resting place: 휴실
+[End]
+
+
+[School Objects]
+Calculator: 계산기
+Globe: 지구본
+Glue: 접착제
+Ruler: 통치자
+Scissor: 가위
+Textbook: 교과서
 [End]
 
 
 [School]
-Calculator: 계산기
-Globe: 지구본
-Glue: 접착제
 Homework: 숙제
-Ruler: 통치자
-Scissor: 가위
-Textbook: 교과서
 Lecture: 강의
+Grade: 성적
+Major: 학과
+Public education: 공교육
+Private education: 사교육
+School vacation: 방학
+Semester: 학기
+Take a semester off: 휴학
+A school is closed temporarily:휴교
 [End]
 
 
@@ -289,4 +315,28 @@ To cook sth, make sth cooked, make it edible: 익히다
 To be related with sth: sth-에 관련되다
 More than noun: noun 이상
 To take time: 시간이 걸리다
+[End]
+
+
+[Money Related]
+Debt: 빗
+Pocket money: 용돈
+Price: 값
+Paper money: 지폐
+Coin: 동전
+[End]
+
+
+[Time]
+Immediately, this instance: 당장
+For the time being: 당분간
+Eventually: 결국
+Forever: 영원히, 평생
+Originally, initially, always: 원래
+Later: 나중에
+Usually: 주로
+Sometimes: 가끔, 때로
+Past: 과거
+Present: 현재
+All throughout: 내내
 [End]
