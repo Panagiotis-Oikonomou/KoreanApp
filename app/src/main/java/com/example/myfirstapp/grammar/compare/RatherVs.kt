@@ -45,7 +45,8 @@ fun RatherVs() {
         Spacer(modifier = Modifier.height(20.dp))
 
         Text(text = "2. 차라리", fontSize = 16.sp)
-        Text(text = "Choosing the less bad one among two undesirable options A, B both bad. The emphasis is in how bad something is.", fontSize = 16.sp)
+        Text(text = "1) Choosing the less bad one among two undesirable options A, B both bad. The emphasis is in how bad something is.", fontSize = 16.sp)
+        Text(text = "2) It can also suggest that an alternative option is more reasonable or acceptable.", fontSize = 16.sp)
 
         Spacer(modifier = Modifier.height(10.dp))
 

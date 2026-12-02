@@ -127,6 +127,10 @@ fun AllMakeSentence(navController: NavController) {
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("assoonas")}
         ) { Text("-자마자 — As Soon As / Immediately After")}
 
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("doingafterrealization")}
+        ) { Text("-고 보니 — After Doing Something, I Realized...")}
+
         Spacer(modifier = Modifier.height(16.dp))
     }
 }

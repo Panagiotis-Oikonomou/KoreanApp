@@ -94,4 +94,8 @@ fun NavGraphBuilder.makesentenceGraph(
     composable("assoonas") {
         AsSoonAs()
     }
+
+    composable("doingafterrealization") {
+        DoingAfterRealization()
+    }
 }
