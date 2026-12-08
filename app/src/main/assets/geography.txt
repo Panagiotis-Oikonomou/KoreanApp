@@ -1,0 +1,115 @@
+[Animals]
+Ant: 개미
+Crab: 게
+Crane: 두루미
+Crow: 까마귀
+Deer: 사슴
+Eagle: 독수리
+Eel: 장어
+Elephant: 코끼리
+Frog: 개구리
+Gator: 악어
+Giraffe: 기린
+Goose: 거의
+Hippo: 하마
+Jaguar: 표범
+Lobster: 대게
+Magpie: 까치
+Raccoon: 너구리
+Rhinoceros: 코뿔소
+Seal: 물개
+Ostrich: 타조
+Owl: 부엉이
+Octopus: 문어
+Zebra: 얼룩말
+[End]
+
+
+[Countries]
+Australia: 호주
+Germany: 독일
+Thailand: 태국
+International: 국제
+[End]
+
+
+[Weather & Temperature]
+Climate: 기후
+Cloud: 구름
+Drought: 가뭄
+Earthquake: 지진
+Flood: 홍수
+Fog: 안개
+Humidity: 습도
+Lightning: 번개
+Rainbow: 무지개
+Star: 별
+Sun: 태향 / 해
+Temperature: 온도
+Wind: 바람
+Heat: 열
+Below zero: 영하
+[End]
+
+
+[Nature]
+Air: 공기
+Branch: 가지
+Galaxy: 은하수
+Leaf: 잎
+Stone: 돌
+Dust: 먼지
+Soil: 흙
+Plant: 식물
+Nature: 자연
+[End]
+
+
+[Nature Places]
+Cliff: 절벽
+Desert: 사막
+Forest: 숲
+Glacier: 빙하
+Ground: 땅
+Hill: 언덕
+Island: 섬
+Lake: 호수
+Valley: 계곡
+World: 세계
+Coast: 해안
+[End]
+
+
+[Work Places]
+Airport: 공항
+Cinema: 영화관
+Convenience store: 편의점
+Facility: 시설
+Factory: 공장
+Garden: 정원
+Gym: 헬스장
+Fire station: 소방서
+Gas station: 주유소
+Hair salon: 미용실
+Museum: 박물관
+Parking lot: 주차장
+Police station: 경찰서
+Pharmacy: 약국
+Temple: 절
+Department store: 백화점
+Workplace: 직장
+[End]
+
+
+[Locations]
+Country: 나라
+Capital: 수도
+Abroad: 해외
+Village: 마을
+Neighborhood: 동네
+Nation, state: 국가
+Entrance: 입구
+Hometown: 고향
+Resting place: 휴실
+Outdoor: 야외
+[End]

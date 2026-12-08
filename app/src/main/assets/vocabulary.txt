@@ -1,40 +1,3 @@
-[Animals]
-Ant: 개미
-Crab: 게
-Crane: 두루미
-Crow: 까마귀
-Deer: 사슴
-Eagle: 독수리
-Eel: 장어
-Elephant: 코끼리
-Frog: 개구리
-Gator: 악어
-Giraffe: 기린
-Goose: 거의
-Hippo: 하마
-Jaguar: 표범
-Lobster: 대게
-Magpie: 까치
-Raccoon: 너구리
-Rhinoceros: 코뿔소
-Seal: 물개
-Ostrich: 타조
-Owl: 부엉이
-Octopus: 문어
-Zebra: 얼룩말
-[End]
-
-
-[Countries]
-Country: 나라
-Australia: 호주
-Germany: 독일
-Thailand: 태국
-International: 국제
-Country: 국가
-[End]
-
-
 [Body Parts]
 Abs: 복근
 Ankle: 발목
@@ -61,40 +24,6 @@ Muscle: 근육
 Spleen: 비장
 Organ: 장기
 Pancreas: 췌장
-[End]
-
-
-[Kitchen Objects]
-Bowl: 그릇
-Knife: 칼
-Ladle: 국자
-Plate: 접시
-Trashcan: 쓰레기동
-Straw: 빨대
-[End]
-
-
-[Other Objects]
-Iron: 다리디
-Key: 열쇠
-Ladder: 사다리
-Mop: 대걸래
-Toothbrush: 칫솔
-Towel: 수건
-Charger: 충전기
-Parachute: 낙하산
-Leash: 목줄
-Rope, string: 줄
-Map: 지도
-[End]
-
-
-[Tools]
-Axe: 도끼
-Hammer: 망치
-Nail: 못
-Shovel: 삽
-Wrench: 렌치
 [End]
 
 
@@ -138,53 +67,6 @@ Manager, section chief(in a company, organization): 과장님
 [End]
 
 
-[Weather]
-Climate: 기후
-Cloud: 구름
-Drought: 가뭄
-Earthquake: 지진
-Flood: 홍수
-Fog: 안개
-Humidity: 습도
-Lightning: 번개
-Rainbow: 무지개
-Star: 별
-Sun: 태향 / 해
-Temperature: 온도
-Wind: 바람
-[End]
-
-
-[Nature]
-Air: 공기
-Branch: 가지
-Cliff: 절벽
-Desert: 사막
-Forest: 숲
-Galaxy: 은하수
-Glacier: 빙하
-Ground: 땅
-Hill: 언덕
-Island: 섬
-Lake: 호수
-Leaf: 잎
-Valley: 계곡
-World: 세계
-Stone: 돌
-Dust: 먼지
-[End]
-
-
-[Cloths]
-Glove: 장갑
-Scarf: 목도리
-Shorts: 반바지
-Sweater: 스웨터
-Necklace: 목걸리
-Ring: 반지
-[End]
-
-
 [Fruits]
 Apricot: 살구
 Fruit: 과일
@@ -208,83 +90,6 @@ Mushroom: 버섯
 Onion: 양파
 Pumpkin: 호박
 Vegetable: 야채
-[End]
-
-
-[Furniture]
-Bathtub: 욕조
-Bookshelf: 책장
-Closet: 옷장
-Desk: 책장
-Drawer: 서랍
-Floor: 바닥
-Refrigerator: 냉장고
-Table: 탁자
-Toilet: 변기
-Washing machine: 세탁기
-Furniture: 가구
-[End]
-
-
-[Places]
-Airport: 공항
-Cinema: 영화관
-Convenience store: 편의점
-Facility: 시설
-Factory: 공장
-Garden: 정원
-Gym: 헬스장
-Fire station: 소방서
-Gas station: 주유소
-Hair salon: 미용실
-Museum: 박물관
-Parking lot: 주차장
-Police station: 경찰서
-Pharmacy: 약국
-Temple: 절
-Department store: 백화점
-Entrance: 입구
-Hometown: 고향
-Resting place: 휴실
-[End]
-
-
-[School Objects]
-Calculator: 계산기
-Globe: 지구본
-Glue: 접착제
-Ruler: 통치자
-Scissor: 가위
-Textbook: 교과서
-[End]
-
-
-[School]
-Homework: 숙제
-Lecture: 강의
-Grade: 성적
-Major: 학과
-Public education: 공교육
-Private education: 사교육
-School vacation: 방학
-Semester: 학기
-Take a semester off: 휴학
-A school is closed temporarily:휴교
-[End]
-
-
-[School Subjects]
-Art: 미술
-Biology: 생물학
-Chemistry: 화학
-Economics: 경제학
-Geography: 지리학
-History: 역사
-Physics: 물리학
-Politics: 정치
-Psychology: 심리학
-Science: 과학
-School subject: 과목
 [End]
 
 
@@ -324,6 +129,9 @@ Pocket money: 용돈
 Price: 값
 Paper money: 지폐
 Coin: 동전
+Wage: 급여
+Hourly payment: 시급
+Free of charge: 무료
 [End]
 
 
@@ -339,4 +147,15 @@ Sometimes: 가끔, 때로
 Past: 과거
 Present: 현재
 All throughout: 내내
+Recent: 최신
+Recently: 최근
+For a long time: 오랫동안
+Next: 다음
+Previous: 이전
+After: 이후
+Just now, a moment ago: 방금
+At last, finally: 드디어
+Beforehand, in advance: 미리
+Still: 여전히
+Vacation: 휴가
 [End]

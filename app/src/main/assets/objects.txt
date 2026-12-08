@@ -1,0 +1,61 @@
+[Kitchen Objects]
+Bowl: 그릇
+Knife: 칼
+Ladle: 국자
+Plate: 접시
+Trashcan: 쓰레기동
+Straw: 빨대
+[End]
+
+
+[Other Objects]
+Iron: 다리디
+Key: 열쇠
+Ladder: 사다리
+Mop: 대걸래
+Toothbrush: 칫솔
+Towel: 수건
+Charger: 충전기
+Parachute: 낙하산
+Leash: 목줄
+Rope, string: 줄
+Map: 지도
+Doll: 인형
+Brick: 벽돌
+Nest: 둥지
+Matchstick: 선냥
+[End]
+
+
+[Tools]
+Axe: 도끼
+Hammer: 망치
+Nail: 못
+Shovel: 삽
+Wrench: 렌치
+[End]
+
+
+[Cloths]
+Glove: 장갑
+Scarf: 목도리
+Shorts: 반바지
+Sweater: 스웨터
+Necklace: 목걸리
+Ring: 반지
+[End]
+
+
+[Furniture]
+Bathtub: 욕조
+Bookshelf: 책장
+Closet: 옷장
+Desk: 책장
+Drawer: 서랍
+Floor: 바닥
+Refrigerator: 냉장고
+Table: 탁자
+Toilet: 변기
+Washing machine: 세탁기
+Furniture: 가구
+[End]

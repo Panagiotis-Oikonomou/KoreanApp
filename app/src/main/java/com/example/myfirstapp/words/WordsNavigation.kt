@@ -8,17 +8,17 @@ import com.example.myfirstapp.layouts.WordsLayout
 fun NavGraphBuilder.wordsGraph(
     navController: NavHostController
 ) {
-    composable("words") {
-        WordsScreen(navController)
-    }
+    composable("words") { WordsScreen(navController) }
 
-    composable("adjectives") {
-        AdjectivesScreen(navController)
-    }
+    composable("adjectives") { AdjectivesScreen(navController) }
 
-    composable("verbs") {
-        VerbsScreen(navController)
-    }
+    composable("verbs") { VerbsScreen(navController) }
+
+    composable("geography") { GeographyScreen(navController) }
+
+    composable("objects") { ObjectsScreen(navController) }
+
+    composable("school") { SchoolScreen(navController) }
 
     composable("{upperLevel}/{categoryName}") { backStackEntry ->
 
@@ -31,6 +31,9 @@ fun NavGraphBuilder.wordsGraph(
         if(whatFile == "words") file = "vocabulary.txt"
         else if(whatFile == "adjectives") file = "adjectives.txt"
         else if(whatFile == "verbs") file = "verbs.txt"
+        else if(whatFile == "geography") file = "geography.txt"
+        else if(whatFile == "objects") file = "objects.txt"
+        else if(whatFile == "school") file = "school.txt"
 
         WordsLayout(categoryName, file)
     }

@@ -1,0 +1,52 @@
+[School & Education]
+Homework: 숙제
+Lecture: 강의
+Grade: 성적
+Major: 학과
+Public education: 공교육
+Private education: 사교육
+School vacation: 방학
+Semester: 학기
+Take a semester off: 휴학
+A school is closed temporarily:휴교
+Grammar: 문법
+[End]
+
+
+[School Objects]
+Calculator: 계산기
+Globe: 지구본
+Glue: 접착제
+Ruler: 통치자
+Scissor: 가위
+Textbook: 교과서
+[End]
+
+
+[School Subjects]
+Art: 미술
+Biology: 생물학
+Chemistry: 화학
+Economics: 경제학
+Geography: 지리학
+History: 역사
+Physics: 물리학
+Politics: 정치
+Psychology: 심리학
+Science: 과학
+School subject: 과목
+[End]
+
+
+[Technology & Science]
+Technology, skill: 기술
+Electricity: 전기
+Machine: 기계
+Irregular: 불규칙
+[End]
+
+[Art, Culture & Entertainment]
+Culture: 문화
+Literature: 문학
+Scene: 장면
+[End]

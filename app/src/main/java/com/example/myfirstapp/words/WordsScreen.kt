@@ -37,7 +37,7 @@ fun WordsScreen(navController: NavController) {
         Spacer(modifier = Modifier.height(24.dp))
 
         Text(
-            text = "Words",
+            text = "Vocabulary",
             modifier = Modifier.fillMaxWidth(),
             style = MaterialTheme.typography.headlineMedium,
             fontWeight = FontWeight.Bold,
@@ -53,12 +53,16 @@ fun WordsScreen(navController: NavController) {
         ) { Text(text = "Verbs 동사", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Animals")}
-        ) { Text(text = "Animals", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("geography")}
+        ) { Text(text = "Geography & Locations", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Countries")}
-        ) { Text(text = "Countries", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("objects")}
+        ) { Text(text = "Objects, Tools & Cloths", fontSize = 20.sp)}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("school")}
+        ) { Text(text = "School & Education", fontSize = 20.sp)}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Body Parts")}
@@ -69,18 +73,6 @@ fun WordsScreen(navController: NavController) {
         ) { Text(text = "Organs", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Kitchen Objects")}
-        ) { Text(text = "Kitchen Objects", fontSize = 20.sp)}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Other Objects")}
-        ) { Text(text = "Other Objects", fontSize = 20.sp)}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Tools")}
-        ) { Text(text = "Tools", fontSize = 20.sp)}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Family")}
         ) { Text(text = "Family", fontSize = 20.sp)}
 
@@ -89,44 +81,12 @@ fun WordsScreen(navController: NavController) {
         ) { Text(text = "Jobs", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Weather")}
-        ) { Text(text = "Weather", fontSize = 20.sp)}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Nature")}
-        ) { Text(text = "Nature", fontSize = 20.sp)}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Cloths")}
-        ) { Text(text = "Cloths", fontSize = 20.sp)}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Fruits")}
         ) { Text(text = "Fruits", fontSize = 20.sp)}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Vegetables")}
         ) { Text(text = "Vegetables", fontSize = 20.sp)}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Furniture")}
-        ) { Text(text = "Furniture", fontSize = 20.sp)}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Places")}
-        ) { Text(text = "Places", fontSize = 20.sp)}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/School")}
-        ) { Text(text = "School", fontSize = 20.sp)}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/School Objects")}
-        ) { Text(text = "School Objects", fontSize = 20.sp)}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/School Subjects")}
-        ) { Text(text = "School Subjects", fontSize = 20.sp)}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Directions")}
