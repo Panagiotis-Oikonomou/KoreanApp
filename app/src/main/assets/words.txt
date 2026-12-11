@@ -1,0 +1,65 @@
+[Phrases & Expressions]
+Sth is boring: 지루하다
+To be tired of repetition: 질지다
+To wash clothes: 옷을 빨다
+To run an errand: 심부름을 하다
+To have sm do an errand: 심부름을 시키다
+To order(food, items etc.): sth-을/를 시키다
+To have sm do sth: person-한테/에게 sth-을/를 시키다
+To enlist: 군대를 하다
+To cook sth, make sth cooked, make it edible: 익히다
+To be related with sth: sth-에 관련되다
+More than noun: noun 이상
+To take time: 시간이 걸리다
+[End]
+
+
+[Adverbs & Degree]
+Separately: 따로
+A little bit, somewhat, slightly: 약간
+Roughly, approximately: 대략
+Roughly, carelessly, without much detail: 대충
+Very, extrmely: 엄청,
+Truly, quite: 참
+Very (conversational): 되게
+Quickly: 얼른, 어서
+Fully, completely: 가득
+Simply, easily, briefly: 간단히
+Surely, certainly, undoubtedly: 꼭
+Definitely, must, without a doubt: 꼭
+Obviously, naturally: 당연하지
+Amongst: 중에서
+Consistently: 꾸준히
+[End]
+
+
+[General Nouns & Concepts]
+Fire: 불
+Light: 빛
+View, scenery: 경치
+Fact: 사실
+Instead, in place of: 대신
+Match (competition / game): 경기
+Race (competition): 경주
+Race (ethnicity): 인종
+Ambulance: 구급차
+[End]
+
+
+[Physical Appearance & Characteristics]
+Appearance: 외모
+Sweat: 땀
+Smile: 미소
+Movement of feet: 발길
+Movement of hand: 손길
+Bare hand: 맨손
+Bare foot: 맨발
+[End]
+
+
+[Fantasy]
+Ghost: 귀신
+Angel: 천사
+Pirate: 해적
+Magic: 마법
+[End]

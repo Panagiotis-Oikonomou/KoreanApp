@@ -53,6 +53,14 @@ fun WordsScreen(navController: NavController) {
         ) { Text(text = "Verbs 동사", fontSize = 20.sp)}
 
         Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("body")}
+        ) { Text(text = "Body", fontSize = 20.sp)}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("foods")}
+        ) { Text(text = "Foods", fontSize = 20.sp)}
+
+        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("geography")}
         ) { Text(text = "Geography & Locations", fontSize = 20.sp)}
 
@@ -65,40 +73,40 @@ fun WordsScreen(navController: NavController) {
         ) { Text(text = "School & Education", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Body Parts")}
-        ) { Text(text = "Body Parts", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("work")}
+        ) { Text(text = "Work & Life", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Organs")}
-        ) { Text(text = "Organs", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("directions")}
+        ) { Text(text = "Directions, Time & Measurements", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Family")}
-        ) { Text(text = "Family", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("society")}
+        ) { Text(text = "Society & Politics", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Jobs")}
-        ) { Text(text = "Jobs", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("emotions")}
+        ) { Text(text = "Emotions & Human Behavior", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Fruits")}
-        ) { Text(text = "Fruits", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Phrases & Expressions")}
+        ) { Text(text = "Phrases & Expressions", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Vegetables")}
-        ) { Text(text = "Vegetables", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Fantasy")}
+        ) { Text(text = "Fantasy", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Directions")}
-        ) { Text(text = "Directions", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Physical Appearance & Characteristics")}
+        ) { Text(text = "Physical Appearance & Characteristics", fontSize = 16.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Money Related")}
-        ) { Text(text = "Money Related", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/General Nouns & Concepts")}
+        ) { Text(text = "General Nouns & Concepts", fontSize = 20.sp)}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Time")}
-        ) { Text(text = "Time", fontSize = 20.sp)}
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words/Adverbs & Degree")}
+        ) { Text(text = "Adverbs & Degree", fontSize = 20.sp)}
 
         Spacer(modifier = Modifier.height(16.dp))
     }

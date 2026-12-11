@@ -24,6 +24,7 @@ Doll: 인형
 Brick: 벽돌
 Nest: 둥지
 Matchstick: 선냥
+Gold medal: 금메달
 [End]
 
 

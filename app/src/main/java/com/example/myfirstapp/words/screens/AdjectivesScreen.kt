@@ -1,4 +1,4 @@
-package com.example.myfirstapp.words
+package com.example.myfirstapp.words.screens
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
