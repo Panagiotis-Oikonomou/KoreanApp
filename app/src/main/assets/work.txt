@@ -1,0 +1,65 @@
+[Jobs & Employment]
+Athlete: 운동선수
+Carpenter: 목수
+Cashier: 출납계원
+Dentist: 치과의사
+Detective: 수사관
+Farmer: 농부
+Firefighter: 소방관
+Janitor: 관리인
+Journalist: 기자
+Judge: 판사
+Lawyer: 변호사
+Mechanic: 정비공
+Nurse: 간호사
+Pharmacist: 약사
+Pilot: 비행사
+Policeman: 경찰관
+Professor: 교수
+Prosecutor: 검사
+Secretary: 비서
+Veterinarian: 수의사
+Waiter: 정업원
+Manager, section chief(in a company, organization): 과장님
+Professional: 전문가 / 전문직
+Any job, job position: 일자리
+Job seeking: 구직
+Unemployed: 백수
+Instructor: 강사
+[End]
+
+
+[Money Related]
+Debt: 빗
+Pocket money: 용돈
+Price: 값
+Paper money: 지폐
+Coin: 동전
+Wage: 급여
+Hourly payment: 시급
+Free of charge: 무료
+[End]
+
+
+[Work, Plans & Achievements]
+Plan: 계획
+Performance, show: 공연
+Goal: 옥표
+Winner: 승자
+Score: 점수
+Advantage, pros: 장점
+Disadvantage, cons: 단점
+Shutdown: 종료
+[End]
+
+
+[Life & Experiences]
+Wedding: 결혼식
+Life: 인생
+Experience: 경험
+Memory (good): 추억
+Errand: 심부름
+Labor: 노동
+Opportunity: 기회
+Miracle: 기적
+[End]
