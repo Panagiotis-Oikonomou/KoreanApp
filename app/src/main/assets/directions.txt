@@ -1,0 +1,49 @@
+[Directions]
+Back: 뒤
+East: 동쪽
+Front: 앞
+Left: 왼쪽
+Middle: 가 운데
+Next to: 옆
+North: 북쪽
+Right: 오른쪽
+South: 남쪽
+West: 서쪽
+[End]
+
+
+[Time]
+Immediately, this instance: 당장
+For the time being: 당분간
+Eventually: 결국
+Forever: 영원히, 평생
+Originally, initially, always: 원래
+Later: 나중에
+Usually: 주로
+Sometimes: 가끔, 때로
+Past: 과거
+Present: 현재
+All throughout: 내내
+Recent: 최신
+Recently: 최근
+For a long time: 오랫동안
+Next: 다음
+Previous: 이전
+After: 이후
+Just now, a moment ago: 방금
+At last, finally: 드디어
+Beforehand, in advance: 미리
+Still: 여전히
+Vacation: 휴가
+On time: 제 시간
+[End]
+
+[Measurements & Quantities]
+Length: 길이
+Distance: 거리
+Rate, ratio: 비율
+Infinity: 무한대
+Portions: 인분
+Shape: 모양
+Materials, ingredients: 재료
+[End]
