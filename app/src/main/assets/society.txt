@@ -1,0 +1,33 @@
+[Family]
+Aunt: 나라
+Cousin: 호주
+Father in law: 시아버지
+Granddaughter: 독일
+Grandparent: 태국
+Grandson: 손자
+Mother in law: 시아머니
+Parent: 부모님
+Parents in law: 시부모님
+Uncle: 삼촌
+[End]
+
+
+[Society & Politics]
+Public: 공
+Private: 사
+Charity: 자선
+Peace: 평화
+Regulation: 규정
+Duty, obligation: 의무
+List of names: 명단
+King: 왕
+[End]
+
+
+[War & Military]
+War: 전쟁
+Navy: 해군
+Army: 군대
+Ceasefire, truce: 휴전
+Punishment: 벌
+[End]
