@@ -1,0 +1,27 @@
+[Body Parts]
+Abs: 복근
+Ankle: 발목
+Arm: 팔
+Back: 등
+Beard: 수염
+Cheek: 볼
+Chin: 턱
+Elbow: 팔꿈치
+Thigh: 허복지
+Waist: 허리
+[End]
+
+
+[Organs]
+Blood: 혈액 / 피
+Brain: 뇌
+Heart: 심장
+Intestines: 장
+Kidney: 신장
+Liver: 간
+Lung: 폐
+Muscle: 근육
+Spleen: 비장
+Organ: 장기
+Pancreas: 췌장
+[End]
