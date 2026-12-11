@@ -1,0 +1,39 @@
+[Words to Describe Someone]
+Genius:  천재
+[End]
+
+
+[Emotions & Feelings]
+Emotion: 감정
+Hope: 희망
+Inspiration: 영감
+Being moved, deep impression: 감동
+Courage: 용기
+Comfort: 위로
+Anxiety: 불안
+Worry: 걱정
+Anger: 화
+[End]
+
+
+[Personality & Human Behavior]
+Behavior, action: 행동
+Personality: 성격
+Greed, desire: 욕심
+Obsession: 집착
+Habit: 습관
+Motivation, enthusiasm: 의욕
+Ability: 능력
+[End]
+
+
+[Relationships & Social Connections]
+Relationship, connection: 관계
+Fate, connection between people: 인연
+Destiny: 운명
+Privacy: 사생활
+Gender: 성별
+Human: 인간
+Victim: 피해자
+Citizen: 시민
+[End]
