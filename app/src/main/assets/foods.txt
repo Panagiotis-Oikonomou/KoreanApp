@@ -1,0 +1,24 @@
+[Fruits]
+Apricot: 살구
+Fruit: 과일
+Grapes: 포도
+Nectarine: 복숭아
+Pear: 배
+Tangerine: 귤
+Watermelon: 수박
+[End]
+
+
+[Vegetables]
+Cabbage: 양배추
+Carrot: 당근
+Corn: 옥수수
+Eggplant: 가지
+Garlic: 마늘
+Green onion: 파
+Lettuce: 양상추
+Mushroom: 버섯
+Onion: 양파
+Pumpkin: 호박
+Vegetable: 야채
+[End]
