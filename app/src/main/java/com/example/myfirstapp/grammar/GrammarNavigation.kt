@@ -29,7 +29,6 @@ import com.example.myfirstapp.grammar.solo.Passive
 import com.example.myfirstapp.grammar.solo.PastExperience
 import com.example.myfirstapp.grammar.solo.Permission
 import com.example.myfirstapp.grammar.solo.Question
-import com.example.myfirstapp.grammar.wouldcs.Regret
 import com.example.myfirstapp.grammar.solo.TheMost
 import com.example.myfirstapp.grammar.solo.TimeDate
 import com.example.myfirstapp.grammar.verbconstruction.verbconstructionGraph
