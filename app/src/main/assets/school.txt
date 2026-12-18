@@ -8,8 +8,9 @@ Private education: 사교육
 School vacation: 방학
 Semester: 학기
 Take a semester off: 휴학
-A school is closed temporarily:휴교
+A school is closed temporarily: 휴교
 Grammar: 문법
+To screw a test (slang): 시험을 망하다
 [End]
 
 
