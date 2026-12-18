@@ -3,99 +3,52 @@ package com.example.myfirstapp.grammar.makesentence
 import androidx.navigation.NavGraphBuilder
 import androidx.navigation.NavHostController
 import androidx.navigation.compose.composable
+import com.example.myfirstapp.grammar.wouldcs.ShouldHave
 
 fun NavGraphBuilder.makesentenceGraph(
     navController: NavHostController
 ) {
-    composable("makesentence") {
-        AllMakeSentence(navController)
-    }
+    composable("makesentence") { AllMakeSentence(navController) }
 
-    composable("adverbial") {
-        AdverbialClause()
-    }
+    composable("adverbial") { AdverbialClause() }
 
-    composable("shouldhave") {
-        ShouldHave()
-    }
+    composable("verbwithnoun") { VerbWithNoun() }
 
-    composable("verbwithnoun") {
-        VerbWithNoun()
-    }
+    composable("suroeok") { Sureok() }
 
-    composable("suroeok") {
-        Sureok()
-    }
+    composable("maeumteul") { MaeumeTeul() }
 
-    composable("maeumteul") {
-        MaeumeTeul()
-    }
+    composable("tofeel") { ToFeel() }
 
-    composable("tofeel") {
-        ToFeel()
-    }
+    composable("nomatterhow") { NoMatterHow() }
 
-    composable("nomatterhow") {
-        NoMatterHow()
-    }
+    composable("manyak") { Manyak() }
 
-    composable("manyak") {
-        Manyak()
-    }
+    composable("jidweta") { Jidweta() }
 
-    composable("jidweta") {
-        Jidweta()
-    }
+    composable("verbmankeum") { VerbMankeum() }
 
-    composable("verbmankeum") {
-        VerbMankeum()
-    }
+    composable("introduce") { Introduce() }
 
-    composable("introduce") {
-        Introduce()
-    }
+    composable("forsomeone") { ForSomeone() }
 
-    composable("forsomeone") {
-        ForSomeone()
-    }
+    composable("similarsituations") { SimilarSituations() }
 
-    composable("similarsituations") {
-        SimilarSituations()
-    }
+    composable("withoutverbing") { WithoutVerbing() }
 
-    composable("withoutverbing") {
-        WithoutVerbing()
-    }
+    composable("whiledoing") { WhileDoing() }
 
-    composable("whiledoing") {
-        WhileDoing()
-    }
+    composable("accordingto") { AccordingTo() }
 
-    composable("accordingto") {
-        AccordingTo()
-    }
+    composable("must") { Must() }
 
-    composable("must") {
-        Must()
-    }
+    composable("hypothetical") { Hypothetical() }
 
-    composable("hypothetical") {
-        Hypothetical()
-    }
+    composable("badchoices") { BadChoices() }
 
-    composable("badchoices") {
-        BadChoices()
-    }
+    composable("unchangedcond") { UnchangedCond() }
 
-    composable("unchangedcond") {
-        UnchangedCond()
-    }
+    composable("assoonas") { AsSoonAs() }
 
-    composable("assoonas") {
-        AsSoonAs()
-    }
-
-    composable("doingafterrealization") {
-        DoingAfterRealization()
-    }
+    composable("doingafterrealization") { DoingAfterRealization() }
 }

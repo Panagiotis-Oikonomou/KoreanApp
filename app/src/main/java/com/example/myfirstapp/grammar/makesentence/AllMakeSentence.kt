@@ -48,10 +48,6 @@ fun AllMakeSentence(navController: NavController) {
         ) { Text("-ㄹ/을 때 — Adverbial Clause")}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("shouldhave")}
-        ) { Text("-아/어 야겠다/야되겠다, -아/어 + 야 되다/하다 — I Should Verb and I Have to Verb")}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("verbwithnoun")}
         ) { Text("없이 — To Verb without a Noun")}
 

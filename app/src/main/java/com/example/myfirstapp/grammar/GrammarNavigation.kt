@@ -17,7 +17,6 @@ import com.example.myfirstapp.grammar.particles.particlesGraph
 import com.example.myfirstapp.grammar.questioncounter.questioncounterGraph
 import com.example.myfirstapp.grammar.solo.Anything
 import com.example.myfirstapp.grammar.solo.AsYou
-import com.example.myfirstapp.grammar.solo.CanDo
 import com.example.myfirstapp.grammar.solo.ClarifyingSth
 import com.example.myfirstapp.grammar.solo.Deunji
 import com.example.myfirstapp.grammar.solo.Feelings
@@ -30,11 +29,12 @@ import com.example.myfirstapp.grammar.solo.Passive
 import com.example.myfirstapp.grammar.solo.PastExperience
 import com.example.myfirstapp.grammar.solo.Permission
 import com.example.myfirstapp.grammar.solo.Question
-import com.example.myfirstapp.grammar.solo.Regret
+import com.example.myfirstapp.grammar.wouldcs.Regret
 import com.example.myfirstapp.grammar.solo.TheMost
 import com.example.myfirstapp.grammar.solo.TimeDate
 import com.example.myfirstapp.grammar.verbconstruction.verbconstructionGraph
 import com.example.myfirstapp.grammar.verbtonoun.verbtonounGraph
+import com.example.myfirstapp.grammar.wouldcs.wouldcsGraph
 
 fun NavGraphBuilder.grammarGraph(
     navController: NavHostController
@@ -114,19 +114,13 @@ fun NavGraphBuilder.grammarGraph(
 
     auxilliaryGraph(navController)
     compareGraph(navController)
+    wouldcsGraph(navController)
 
     composable("themost") {
         TheMost()
     }
-    composable("regret") {
-        Regret()
-    }
     composable("asyou") {
         AsYou()
-    }
-
-    composable("cando") {
-        CanDo()
     }
 
     composable("clarifyingsth") {

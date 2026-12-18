@@ -1,4 +1,4 @@
-package com.example.myfirstapp.grammar.makesentence
+package com.example.myfirstapp.grammar.wouldcs
 
 import androidx.compose.runtime.Composable
 import com.example.myfirstapp.layouts.LearningPage

@@ -37,28 +37,12 @@ fun GrammarScreen(navController: NavController) {
         Text(text = "Grammar", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("particles")}
-        ) { Text("Particles")}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("negation")}
-        ) { Text("Negation")}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("modifyingall")}
         ) { Text("Modifying Form")}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("timedate")}
-        ) { Text("Time and Date")}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("questionwords")}
         ) { Text("Question Words")}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("question")}
-        ) { Text("Questions")}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("becauseall")}
@@ -77,20 +61,60 @@ fun GrammarScreen(navController: NavController) {
         ) { Text("Grammatical Expressions")}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("permission")}
-        ) { Text("도 되다, 도 안 되다, (으)면 되다, (으)면 안 되다 — Giving Permission")}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("verbtonoun")}
         ) { Text("Verb to Noun")}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("intention")}
-        ) { Text("(으)려고, (으)러, 게, 도록 — Saying your Intention")}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("verbconstruction")}
         ) { Text("Verb Construction")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("indirectquotation")}
+        ) { Text("Indirect Quotation")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("future")}
+        ) { Text("More Future")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("causative")}
+        ) { Text("Causative Verbs")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("comparegrammars")}
+        ) { Text("Compare Grammars")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("auxiliary")}
+        ) { Text("Auxiliary Verbs")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("wouldcouldshould")}
+        ) { Text("Would, Could, Should")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("particles")}
+        ) { Text("Particles")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("negation")}
+        ) { Text("Negation")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("timedate")}
+        ) { Text("Time and Date")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("question")}
+        ) { Text("Questions")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("permission")}
+        ) { Text("도 되다, 도 안 되다, (으)면 되다, (으)면 안 되다 — Giving Permission")}
+
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("intention")}
+        ) { Text("(으)려고, (으)러, 게, 도록 — Saying your Intention")}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("opinion")}
@@ -99,10 +123,6 @@ fun GrammarScreen(navController: NavController) {
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("indirectquestion")}
         ) { Text("는/ㄴ/은지 — Indirect Question")}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("indirectquotation")}
-        ) { Text("Indirect Quotation")}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("anything")}
@@ -121,44 +141,20 @@ fun GrammarScreen(navController: NavController) {
         ) { Text("아/어하다 — Feelings in 3rd person")}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("future")}
-        ) { Text("More Future")}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("passive")}
         ) { Text("Passive Verbs")}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("causative")}
-        ) { Text("Causative Verbs")}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("comparegrammars")}
-        ) { Text("Compare Grammars")}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("pastexperience")}
         ) { Text("ㄴ/은 적이 있다/없다 — Past Experience")}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("auxiliary")}
-        ) { Text("Auxiliary Verbs")}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("themost")}
         ) { Text("가장/제일 — The most")}
 
         Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("regret")}
-        ) { Text("ㄹ/을 걸 그랬다, 괜히, 았/었어야 했다 — Showing Regret")}
-
-        Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("asyou")}
         ) { Text("시피 — As you...")}
-
-        Button(
-            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("cando")}
-        ) { Text("ㄹ/을 수 있다/없다 — Ability, Possibility, Permission")}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("clarifyingsth")}
