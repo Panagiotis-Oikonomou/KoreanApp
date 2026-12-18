@@ -11,44 +11,24 @@ fun NavGraphBuilder.makesentenceGraph(
     composable("makesentence") { AllMakeSentence(navController) }
 
     composable("adverbial") { AdverbialClause() }
-
     composable("verbwithnoun") { VerbWithNoun() }
-
     composable("suroeok") { Sureok() }
-
     composable("maeumteul") { MaeumeTeul() }
-
     composable("tofeel") { ToFeel() }
-
     composable("nomatterhow") { NoMatterHow() }
-
     composable("manyak") { Manyak() }
-
     composable("jidweta") { Jidweta() }
-
     composable("verbmankeum") { VerbMankeum() }
-
     composable("introduce") { Introduce() }
-
     composable("forsomeone") { ForSomeone() }
-
     composable("similarsituations") { SimilarSituations() }
-
     composable("withoutverbing") { WithoutVerbing() }
-
     composable("whiledoing") { WhileDoing() }
-
     composable("accordingto") { AccordingTo() }
-
     composable("must") { Must() }
-
     composable("hypothetical") { Hypothetical() }
-
     composable("badchoices") { BadChoices() }
-
     composable("unchangedcond") { UnchangedCond() }
-
     composable("assoonas") { AsSoonAs() }
-
     composable("doingafterrealization") { DoingAfterRealization() }
 }

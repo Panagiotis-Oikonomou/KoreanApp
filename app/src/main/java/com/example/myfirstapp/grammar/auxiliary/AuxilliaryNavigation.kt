@@ -8,23 +8,10 @@ import com.example.myfirstapp.grammar.particles.Boda
 fun NavGraphBuilder.auxilliaryGraph(
     navController: NavHostController
 ) {
-    composable("auxiliary") {
-        AllAuxiliary(navController)
-    }
+    composable("auxiliary") { AllAuxiliary(navController) }
 
-    composable("juda") {
-        Juda()
-    }
-
-    composable("boda") {
-        Boda()
-    }
-
-    composable("become") {
-        Become()
-    }
-
-    composable("inadvance") {
-        InAdvance()
-    }
+    composable("juda") { Juda() }
+    composable("boda") { Boda() }
+    composable("become") { Become() }
+    composable("inadvance") { InAdvance() }
 }

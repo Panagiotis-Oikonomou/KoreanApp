@@ -7,23 +7,10 @@ import androidx.navigation.compose.composable
 fun NavGraphBuilder.becauseGraph(
     navController: NavHostController
 ) {
-    composable("becauseall") {
-        AllBecause(navController)
-    }
+    composable("becauseall") { AllBecause(navController) }
 
-    composable("seo") {
-        Seo()
-    }
-
-    composable("ttaemune") {
-        Taemune()
-    }
-
-    composable("keure") {
-        Keure()
-    }
-
-    composable("becausenoun") {
-        BecauseNoun()
-    }
+    composable("seo") { Seo() }
+    composable("ttaemune") { Taemune() }
+    composable("keure") { Keure() }
+    composable("becausenoun") { BecauseNoun() }
 }

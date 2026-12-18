@@ -7,23 +7,10 @@ import androidx.navigation.compose.composable
 fun NavGraphBuilder.verbtonounGraph(
     navController: NavHostController
 ) {
-    composable("verbtonoun") {
-        AllVerbToNoun(navController)
-    }
+    composable("verbtonoun") { AllVerbToNoun(navController) }
 
-    composable("ki") {
-        Ki()
-    }
-
-    composable("neunkeot") {
-        NeunKeot()
-    }
-
-    composable("kifixed") {
-        KiFixed()
-    }
-
-    composable("diffkineunkeot") {
-        DiffKiNeunkeot()
-    }
+    composable("ki") { Ki() }
+    composable("neunkeot") { NeunKeot() }
+    composable("kifixed") { KiFixed() }
+    composable("diffkineunkeot") { DiffKiNeunkeot() }
 }

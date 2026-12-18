@@ -7,19 +7,9 @@ import androidx.navigation.compose.composable
 fun NavGraphBuilder.futureGraph(
     navController: NavHostController
 ) {
-    composable("future") {
-        AllFuture(navController)
-    }
+    composable("future") { AllFuture(navController) }
 
-    composable("kesseut") {
-        Kesseut()
-    }
-
-    composable("eulke") {
-        Eulke()
-    }
-
-    composable("eule") {
-        Eule()
-    }
+    composable("kesseut") { Kesseut() }
+    composable("eulke") { Eulke() }
+    composable("eule") { Eule() }
 }

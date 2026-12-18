@@ -7,27 +7,11 @@ import androidx.navigation.compose.composable
 fun NavGraphBuilder.modifyingGraph(
     navController: NavHostController
 ) {
-    composable("modifyingall") {
-        AllModifying(navController)
-    }
+    composable("modifyingall") { AllModifying(navController) }
 
-    composable("modifying") {
-        Modifying()
-    }
-
-    composable("morepast") {
-        MorePast()
-    }
-
-    composable("tipsforpast") {
-        TipsForPast()
-    }
-
-    composable("adjective") {
-        Adjective()
-    }
-
-    composable("pastpast") {
-        PastPast()
-    }
+    composable("modifying") { Modifying() }
+    composable("morepast") { MorePast() }
+    composable("tipsforpast") { TipsForPast() }
+    composable("adjective") { Adjective() }
+    composable("pastpast") { PastPast() }
 }

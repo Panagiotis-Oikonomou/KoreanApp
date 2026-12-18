@@ -39,91 +39,57 @@ import com.example.myfirstapp.grammar.wouldcs.wouldcsGraph
 fun NavGraphBuilder.grammarGraph(
     navController: NavHostController
 ) {
-    composable("grammar") {
-        GrammarScreen(navController)
-    }
+    composable("grammar") { GrammarScreen(navController) }
 
     particlesGraph(navController)
 
-    composable("negation") {
-        Negation()
-    }
+    composable("negation") { Negation() }
 
     modifyingGraph(navController)
 
-    composable("timedate") {
-        TimeDate()
-    }
+    composable("timedate") { TimeDate() }
 
     questioncounterGraph(navController)
 
-    composable("question") {
-        Question()
-    }
+    composable("question") { Question() }
 
     becauseGraph(navController)
     endingGraph(navController)
     connectorsGraph(navController)
     makesentenceGraph(navController)
 
-    composable("permission") {
-        Permission()
-    }
+    composable("permission") { Permission() }
 
     verbtonounGraph(navController)
 
-    composable("intention") {
-        Intention()
-    }
+    composable("intention") { Intention() }
 
     verbconstructionGraph(navController)
 
-    composable("opinion") {
-        Opinion()
-    }
-    composable("indirectquestion") {
-        IndirectQuestion()
-    }
+    composable("opinion") { Opinion() }
+    composable("indirectquestion") { IndirectQuestion() }
 
     indirectquationGraph(navController)
 
-    composable("anything") {
-        Anything()
-    }
-    composable("deunji") {
-        Deunji()
-    }
-    composable("heshethey") {
-        HeSheThey()
-    }
-    composable("feelings") {
-        Feelings()
-    }
+    composable("anything") { Anything() }
+    composable("deunji") { Deunji() }
+    composable("heshethey") { HeSheThey() }
+    composable("feelings") { Feelings() }
 
     futureGraph(navController)
 
-    composable("passive") {
-        Passive()
-    }
+    composable("passive") { Passive() }
 
     causativeGraph(navController)
 
-    composable("pastexperience") {
-        PastExperience()
-    }
+    composable("pastexperience") { PastExperience() }
 
     auxilliaryGraph(navController)
     compareGraph(navController)
     wouldcsGraph(navController)
 
-    composable("themost") {
-        TheMost()
-    }
-    composable("asyou") {
-        AsYou()
-    }
+    composable("themost") { TheMost() }
+    composable("asyou") { AsYou() }
 
-    composable("clarifyingsth") {
-        ClarifyingSth()
-    }
+    composable("clarifyingsth") { ClarifyingSth() }
 }

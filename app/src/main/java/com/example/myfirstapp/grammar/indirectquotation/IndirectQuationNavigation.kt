@@ -7,23 +7,10 @@ import androidx.navigation.compose.composable
 fun NavGraphBuilder.indirectquationGraph(
     navController: NavHostController
 ) {
-    composable("indirectquotation") {
-        AllIndirectQuotation(navController)
-    }
+    composable("indirectquotation") { AllIndirectQuotation(navController) }
 
-    composable("indirectquo") {
-        IndirectQuot1()
-    }
-
-    composable("indirectques") {
-        IndirectQuest()
-    }
-
-    composable("indirectcommand") {
-        IndirectCommand()
-    }
-
-    composable("indirectinvitation") {
-        IndirectInvitation()
-    }
+    composable("indirectquo") { IndirectQuot1() }
+    composable("indirectques") { IndirectQuest() }
+    composable("indirectcommand") { IndirectCommand() }
+    composable("indirectinvitation") { IndirectInvitation() }
 }
