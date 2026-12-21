@@ -53,7 +53,7 @@ fun ShouldVeThree() {
                 "Verb stem-지 그랬다",
                 "안 Verb stem-지 그랬다",
                 "Verb stem-지 말지 그랬다",
-                "For a more harsh for shouldn't",
+                "For a more harsh \"shouldn't\"",
                 "Verb-았/었어야지",
                 "Verb-았/었야죠"
             )

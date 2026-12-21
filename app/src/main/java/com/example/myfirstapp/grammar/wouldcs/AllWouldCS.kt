@@ -49,7 +49,7 @@ fun AllWouldCS(navController: NavController) {
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("shouldhave")}
-        ) { Text("-아/어 야겠다/야되겠다, -아/어 + 야 되다/하다 — I Should Verb and I Have to Verb")}
+        ) { Text("-아/어야겠다/되겠다, -아/어야 되다/하다 — I Should Verb and I Have to Verb")}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("wouldve")}

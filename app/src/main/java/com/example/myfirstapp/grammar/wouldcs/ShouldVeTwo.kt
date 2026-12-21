@@ -71,7 +71,7 @@ fun ShouldVeTwo() {
 
         ExamplesLayout(
             listOf(
-                "잠이 안 와요. 커피를 마시지 말걸 그랬어요.." to "I can't fall asleep. I shouldn't have drunk coffee.",
+                "잠이 안 와요. 커피를 마시지 말걸 그랬어요." to "I can't fall asleep. I shouldn't have drunk coffee.",
                 "시험에 떨어졌어요. 더 공부할 걸 그랬어요." to "I failed the test. I should have studied more."
             )
         )

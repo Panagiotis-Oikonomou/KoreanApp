@@ -55,14 +55,14 @@ fun WouldVe() {
         Spacer(modifier = Modifier.height(8.dp))
 
         Text(
-            text = "(으)면: both fore real conditions (cause and effect) and hypothetical situations.",
-            fontSize = 20.sp
+            text = "(으)면: both for real conditions (cause and effect) and hypothetical situations.",
+            fontSize = 16.sp
         )
         Text(
             text = "다면: only for hypothetical (imagined) situations.",
-            fontSize = 20.sp
+            fontSize = 16.sp
         )
-        Spacer(modifier = Modifier.height(8.dp))
+        Spacer(modifier = Modifier.height(10.dp))
 
         ExamplesLayout(
             listOf(

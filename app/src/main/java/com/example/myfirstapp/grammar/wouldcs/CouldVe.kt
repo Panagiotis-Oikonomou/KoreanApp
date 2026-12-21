@@ -62,10 +62,10 @@ fun CouldVe() {
 
         StructureLayout(
             listOf(
-                "1) Verb stem-ㄹ/을 수 있었을 것이다",
-                "1) Verb stem-ㄹ/을 수 없었을 것이다",
-                "1) Verb stem-지 못하다 + 았/었을 것이다",
-                "1) 못 Verb + 았/었을 것이다"
+                "Verb stem-ㄹ/을 수 있었을 것이다",
+                "Verb stem-ㄹ/을 수 없었을 것이다",
+                "Verb stem-지 못하다 + 았/었을 것이다",
+                "못 Verb + 았/었을 것이다"
             )
         )
 
