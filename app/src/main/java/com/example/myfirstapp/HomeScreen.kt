@@ -52,6 +52,10 @@ fun HomeScreen(navController: NavController) {
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("words")}
         ) { Text(text = "Vocabulary", fontSize = 30.sp)}
 
+        Button(
+            modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("wordstest")}
+        ) { Text(text = "Words Test", fontSize = 30.sp)}
+
         Spacer(modifier = Modifier.height(16.dp))
     }
 }

@@ -6,6 +6,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import com.example.myfirstapp.grammar.grammarGraph
 import com.example.myfirstapp.words.wordsGraph
+import com.example.myfirstapp.wordstest.WordsTest
 
 @Composable
 fun MainNavigation() {
@@ -17,6 +18,9 @@ fun MainNavigation() {
     ) {
         composable("home") {
             HomeScreen(navController)
+        }
+        composable("wordstest") {
+            WordsTest()
         }
 
         grammarGraph(navController)
