@@ -32,6 +32,8 @@ To wet sth: 적시다
 To shake: 흔들다
 To apply: 신천하다
 To take a nap: 낮잠을 자다
+To train: 훈련하다
+To place something somewhere: place에 두다
 [End]
 
 
@@ -111,6 +113,7 @@ To breath: 숨을 쉬다
 To smoke: 피우다
 To pray: 기도하다
 To perform exorcism: 굿을 하다
+To stay up all night: 밤을 새다
 [End]
 
 
@@ -200,6 +203,9 @@ To take a test: 시험을 보다
 To land: 착륙하다
 To publish: 출판하다 , 발행하다
 To be promoted(at work): 승진하다
+To work to achieve something: something 따다
+To accomplish something hard: 해내다
+To arrive late(class, work): 지각하다
 [End]
 
 
@@ -228,6 +234,7 @@ To squeeze, set [plans]: 짜다
 To sew: 꿰매다
 To remove, get rid of: 없애다
 To repair: 수리하다
+To yell at someone: 소리 지르다
 [End]
 
 

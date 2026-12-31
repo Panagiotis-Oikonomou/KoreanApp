@@ -43,6 +43,7 @@ Match (competition / game): 경기
 Race (competition): 경주
 Race (ethnicity): 인종
 Ambulance: 구급차
+To be stuck in traffic, there's a traffic jam: 차가 막히다
 [End]
 
 

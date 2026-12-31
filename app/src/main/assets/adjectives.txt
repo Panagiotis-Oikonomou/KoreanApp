@@ -19,6 +19,7 @@ To be hot(weather): 덥다
 To be cold(weather): 춥다
 To be hot(touch): 뜨겁다
 To be cold(touch): 차갑다
+To be chilly: 씰씰하다
 [End]
 
 
