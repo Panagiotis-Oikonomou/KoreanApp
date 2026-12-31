@@ -61,7 +61,7 @@ fun AllWouldCS(navController: NavController) {
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("shouldveone")}
-        ) { Text("-았/었어야 했다(됐다) — Should've")}
+        ) { Text("-았/었어야 했다/됐다 — Should've")}
 
         Button(
             modifier = Modifier.fillMaxWidth(), onClick = {navController.navigate("shouldvetwo")}

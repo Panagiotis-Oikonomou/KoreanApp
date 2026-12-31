@@ -68,7 +68,7 @@ fun WouldVe() {
             listOf(
                 "다 하면 말해." to "If you are finished tell me.",
                 "꾸준히 연습하면 한국어가 많이 늘 거예요." to "If you consistently practice your Korean will improve by a lot.",
-                "(만약) 가족이 없다/으면 정말 슬플 거예요." to "If I had no family, I'll be really sad."
+                "(만약) 가족이 없으면 정말 슬플 거예요." to "If I had no family, I'll be really sad."
             )
         )
 
@@ -92,7 +92,10 @@ fun WouldVe() {
             listOf(
                 "네가 전화를 더 일찍 했다면 받았을 거야." to "If you had call me sooner, I would've answered.",
                 "계속 훈련했더라면 금메달 땄을 거야." to "If I had continued training, I would've won a gold medal.(make it regretful)",
-                "제 친구가 초대하지 않았으면 저는 오지 않았을 거예요." to "If my friend hadn't invited me, I wouldn't have come."
+                "제 친구가 초대하지 않았으면 저는 오지 않았을 거예요." to "If my friend hadn't invited me, I wouldn't have come.",
+                "지하철이  조금이라도 늦게 왔으면 지각했을 거예요." to "I would have been late if the train had come even just a little bit late.",
+                "너를 만나지 않았더라면 행복하지 않았을 거예요." to "If i hadn't met you, I wouldn't been happy.",
+                "차가 막혔으면 지금쯤 도착했을 거예요." to "If there hadn't been a traffic jam, I would have arrived by now."
             )
         )
 

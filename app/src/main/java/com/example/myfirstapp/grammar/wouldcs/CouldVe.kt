@@ -64,7 +64,7 @@ fun CouldVe() {
             listOf(
                 "Verb stem-ㄹ/을 수 있었을 것이다",
                 "Verb stem-ㄹ/을 수 없었을 것이다",
-                "Verb stem-지 못하다 + 았/었을 것이다",
+                "Verb stem-지 못했을 것이다",
                 "못 Verb + 았/었을 것이다"
             )
         )
@@ -111,8 +111,12 @@ fun CouldVe() {
             listOf(
                 "살 수 있었는데  돈을 아끼려고 안 샀어요." to "I could've bought it, but didn't (to save money).",
                 "전화할 수 있었는데 너무 귀찮았어요." to "I could've called you, but I was too lazy.",
-                "공부할 수도 있었는데 아팠어요." to "I could've studied, but I was sick."
+                "공부할 수도 있었는데 아팠어요." to "I could've studied, but I was sick.",
+                "더 빨리 출발했다면 제 시간에 도착할 수 있었을 거예요." to "If I had left faster, I could have arrived on time.",
+                "일찍 일어날 수 있었는데 머리가 아파서 다시 잤어요." to "I could have waken up early but I had a headache so I went back to sleep.",
+                "내 도움이 없었다면 다 하지 못했을 거예요." to "If it wasn't for your help, I couldn't have finished it."
             )
+
         )
 
         Spacer(modifier = Modifier.height(16.dp))

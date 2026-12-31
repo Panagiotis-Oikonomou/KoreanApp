@@ -72,8 +72,12 @@ fun ShouldVeTwo() {
         ExamplesLayout(
             listOf(
                 "잠이 안 와요. 커피를 마시지 말걸 그랬어요." to "I can't fall asleep. I shouldn't have drunk coffee.",
-                "시험에 떨어졌어요. 더 공부할 걸 그랬어요." to "I failed the test. I should have studied more."
+                "시험에 떨어졌어요. 더 공부할 걸 그랬어요." to "I failed the test. I should have studied more.",
+                "지갑이 없어졌어요. 거기에 두지 말 걸 그랬어요." to "I lost my wallet. I shouldn't have put it there.",
+                "비가 오네요. 우산을 가져올 걸 그랬어요." to "It's raining. I should've brought an umbrella.",
+                "딸이 화가 난 것 같아요. 소리 지르지 말 걸 그랬어요." to "I think my daughter is angry at me. I shouldn't have yelled.(regret)"
             )
+
         )
 
         Spacer(modifier = Modifier.height(16.dp))

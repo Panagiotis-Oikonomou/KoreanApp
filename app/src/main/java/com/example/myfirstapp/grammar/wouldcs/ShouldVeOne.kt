@@ -83,8 +83,12 @@ fun ShouldVeOne() {
         ExamplesLayout(
             listOf(
                 "잠이 안 와요. 커피를 마시지 말았어야 했어요.\n잠이 안 와요. 커피를 마시면 안 됐어요." to
-                        "I can't fall asleep. I shouldn't have drunk coffee."
+                        "I can't fall asleep. I shouldn't have drunk coffee.",
+                "날씨가 씰씰하네요. 옷을 더 두겁게 입고 왔어야 했어요." to "The weather is a little chilly. I should have come wearing more thick cloths.",
+                "비가 오네요. 우산을 가져왔어야 했어요." to "It's raining. I should've brought an umbrella.(objective reflection)",
+                "밤을 새지 말았어야 했어요 / 밤을 새면 안 됐어요." to "I shouldn't have stayed up all night.(objective reflection)"
             )
+
         )
 
         Spacer(modifier = Modifier.height(16.dp))

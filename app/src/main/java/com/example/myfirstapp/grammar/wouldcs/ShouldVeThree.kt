@@ -15,6 +15,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.myfirstapp.layouts.ConversationLayout
+import com.example.myfirstapp.layouts.ExamplesLayout
 import com.example.myfirstapp.layouts.StructureLayout
 import com.example.myfirstapp.ui.theme.MyBackground
 
@@ -78,6 +79,13 @@ fun ShouldVeThree() {
         ConversationLayout(
             listOf("잠이 안 와요." to "I can't fall asleep."),
             listOf("낮잠을 자지 말지 그랬어요." to "You shouldn't have taken a nap.")
+        )
+
+        ExamplesLayout(
+            listOf(
+                "나한테 미리 물어보지 그랬어요." to "You should have asked me in advance.",
+                "조심하지 그랬어요." to "You should've been careful."
+            )
         )
 
         Spacer(modifier = Modifier.height(20.dp))
